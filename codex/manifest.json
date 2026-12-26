@@ -1,0 +1,33 @@
+{
+  "edition": "local",
+  "version": "6.2.0-local.1",
+  "files": {
+    ".gitattributes": "289eaf4a5277763bff69a98f23eefc16e387e808db2b7e05cad9680343d67603",
+    ".gitignore": "02497846958d0019d0a41a594ced50b247b7fb71420cb45429090753768910f4",
+    "LICENSE": "a403dd288f2d2cc271fa6b25a9dcd55145a542f7c784497e6857e7c0971d185d",
+    "README.md": "bd2311b3a242507c0ee0d6e2f3b783f052d069f1d8f02b56670539dedb88220b",
+    "addons/paper-scout/ROUNDS.md": "14b560ce5e7d318e7baff0d5b90cb2f526c3d56d502d2c7886247419ad33bcdf",
+    "addons/paper-scout/ledger.py": "ad18c806b4c5dbedef7237a0b0ba063450873c43e768be126153f0ef4d596749",
+    "addons/paper-scout/project.py": "de85fd86b67eefb317412d4c8deec904c4c18b556d5e64e4b34a0ec01632d336",
+    "addons/paper-scout/scout.py": "4e97cf38e1d3a19dad58d815cfe1b5cd202670b368a1ce29af4006160e1d22f1",
+    "addons/paper-scout/selection.py": "54f72adfdb98f203550875848eedccdeff01a1b6f465fdba0edb729bfe566f75",
+    "addons/paper-scout/style.css": "71e4bbdbb5fbf2b3414796b147d3b532bb8d8caff930d1a14d0799351ec9465e",
+    "addons/paper-scout/transfer.py": "6c7935febe64602164e0c12ef742f752b879f747ee3c7e2d1218db1e0dd551c1",
+    "codex/HELP.md": "ce4edb3d921c1616c14990bedc6ea3425a5f794487fe71e3a9cc0d9ad771d72a",
+    "codex/PROTOCOL.md": "c185badec2e3e1aac36098e4f388dae52ff47ff445f861ef54c62fb2ddb4e18e",
+    "codex/VERSION": "d8e75b6a4849f1f66f288d534a120581941c3967189e2605d4bed74175e7e38a",
+    "docs/GUIDE.md": "99151923451034e4609533678fa4dddbd6d6859d3d3f678add03f599d84aaf19",
+    "rules/research.md": "2a50856a6d66f588eea54b404a1a6f41a6569d8919cd50734e11f62490327c7b",
+    "rules/working.md": "711477b0178e4368b5d6435607ab339efc1902eedc971af58c1de58dbff36304",
+    "runtime/__init__.py": "c958dea6c8ee6fa75bd9aebee1b2489a203d34e35ef7a5dbd44d05cd6f878c19",
+    "runtime/codex_profile.py": "af44fe0bca64711402762da8d6058f861c18beaca5c70f8a5356f38ac7e57829",
+    "runtime/codex_research.py": "40070bc3059420ef2c8ac34b4f816596259538a466aa1ed7ed450835966a176e",
+    "runtime/codex_session.py": "32db48ef264a15c4f3e769d18f54937eb8bfa3ed759b85a2e15439e3cb5d2419",
+    "runtime/codex_visits.py": "2e7a2bb78115cb83e40151b68638d1382552200fe881b53087ccc6cf66ffc752",
+    "runtime/duration.py": "c72b4f51d681e87a82a49a6645c1e38344a536ffc50d2a1736dcbb039245d65f",
+    "runtime/local.py": "381e86317e4dadd4d8fa2c28f20d6662d8dfb5901b0cf10d0c56a9ca36e92238",
+    "tests/test_local.py": "9681b6f2a36bdd4087b1b8fd3400f9d37074511734179b4d006fe659e1f4a0f1",
+    "tools/codex.py": "e3492c23b168da0ea162b4118c855ea578e8f8beec61248b6d821a1feb326178",
+    "tools/setup_public.py": "6882c8c5d046d18ff800c7235d24546caa188564c01928631fc67015b98fc46c"
+  }
+}
